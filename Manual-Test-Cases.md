@@ -125,3 +125,10 @@
 | TC098        | Drag Event Cancellation | Drag an unsupported file and drop it                            | Drop zone shows error or ignores                    |        |
 | TC099        | Empty Column Handling   | Upload CSV with empty column headers                            | App displays placeholder names or error             |        |
 | TC100        | Multi-chart Layout      | Upload multiple files back-to-back                             | Each chart replaces or adds to layout appropriately |        |
+
+## Defects
+* TC005
+* TC069
+* TC073
+* TC075
+* TC091
