@@ -103,7 +103,7 @@
 | TC076        | Column Mismatch         | Upload CSV with uneven number of columns                        | App handles gracefully or displays error            |        |
 | TC077        | Headerless CSV          | Upload a CSV file without headers                               | App infers or shows column names as generic (e.g., A, B, C) |        |
 | TC078        | Special Characters      | Upload a CSV with special characters (ñ, ü, €, 漢字, etc.)       | Table and chart render correctly                    |        |
-| TC079        | HTML Injection Attempt  | Include HTML/JS in a CSV cell                                   | HTML is escaped and not rendered                    |        |
+| TC079        | HTML Injection Attempt  | Include HTML/JS in a CSV cell                                   | HTML is escaped and not rendered                    |    not implemented    |
 | TC080        | Duplicate Columns       | Upload CSV with duplicated column names                         | Chart uses correct data, handles duplicates         |        |
 | TC081        | Large Dataset           | Upload CSV with 10,000+ rows                                    | Preview limited, chart remains responsive           |        |
 | TC082        | Missing Data Fields     | Upload CSV with missing values in cells                         | Table shows gaps; chart handles gracefully          |        |
@@ -116,15 +116,15 @@
 | TC089        | Manual Chart Switch     | After uploading, switch between bar/line/pie charts             | Chart updates correctly                             |   not implemented     |
 | TC090        | Chart with Same Values  | Upload CSV where all y-values are the same                      | Chart renders with flat bars                        |        |
 | TC091        | Invalid File Extension  | Rename TXT to CSV and upload                                    | App detects invalid format                          |    -    |
-| TC092        | Accessibility: ARIA     | Check upload area for appropriate ARIA labels                   | ARIA roles are present and accurate                 |        |
-| TC093        | Accessibility: Focus    | Navigate with keyboard and check focus visibility               | All interactive elements highlight on focus         |        |
+| TC092        | Accessibility: ARIA     | Check upload area for appropriate ARIA labels                   | ARIA roles are present and accurate                 |      not implemented  |
+| TC093        | Accessibility: Focus    | Navigate with keyboard and check focus visibility               | All interactive elements highlight on focus         |   not implemented     |
 | TC094        | Visual Regression       | Reload same file and compare chart/table consistency            | Output matches previous load                        |        |
 | TC095        | Unicode Support         | Upload CSV containing Unicode emoji and symbols                 | Emojis render correctly                             |        |
 | TC096        | Tooltip on Chart        | Hover over a chart bar                                          | Tooltip displays label and value                    |        |
 | TC097        | Chart Axis Scaling      | Upload data with large y-axis variation                        | Y-axis scales dynamically                           |        |
 | TC098        | Drag Event Cancellation | Drag an unsupported file and drop it                            | Drop zone shows error or ignores                    |        |
 | TC099        | Empty Column Handling   | Upload CSV with empty column headers                            | App displays placeholder names or error             |        |
-| TC100        | Multi-chart Layout      | Upload multiple files back-to-back                             | Each chart replaces or adds to layout appropriately |        |
+| TC100        | Multi-chart Layout      | Upload multiple files back-to-back                             | Each chart replaces or adds to layout appropriately |   not implemented     |
 
 ## Defects
 * TC005
