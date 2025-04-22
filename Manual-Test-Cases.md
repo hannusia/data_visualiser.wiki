@@ -1,4 +1,4 @@
-## Upload Functionality
+## Upload functionality
 
 | Test Case ID |         Feature        |             Steps to Execute            |            Expected Result            | Status |
 |:------------:|:----------------------:|:---------------------------------------:|:-------------------------------------:|:------:|
@@ -82,3 +82,46 @@
 | TC063        | Chart Tooltip Accuracy | Hover over chart bars or points                        | Tooltip shows accurate data point info        |        |
 | TC064        | Chart Legend Behavior  | Upload CSV with multiple series (columns)              | Legend appears and can be toggled             |        |
 | TC065        | Chart Axis Labeling    | Upload CSV with long column names                      | Axis labels are truncated or wrapped properly |        |
+
+## User experience
+| Test Case ID |        Feature         |                   Steps to Execute                    |                   Expected Result                   | Status |
+|:------------:|:----------------------:|:-----------------------------------------------------:|:----------------------------------------------------:|:------:|
+| TC066        | File Name Display      | Upload a file via browse                              | File name appears next to the "browse" button        |        |
+| TC067        | Drag-and-Drop Upload   | Drag CSV file into drop area                          | File is accepted and preview is shown                |        |
+| TC068        | UI Responsiveness      | Resize browser window to mobile size                  | UI adapts for smaller screens                        |        |
+| TC069        | Keyboard Navigation    | Navigate through inputs and buttons with Tab key      | Focus moves logically and visibly                    |        |
+| TC070        | Button Disabled State  | Click "upload" button without selecting a file        | App shows alert or prevents action                   |        |
+| TC071        | Multiple Uploads       | Upload different files one after another              | Chart and table update accordingly                   |        |
+| TC072        | File Size Limit        | Try uploading a large CSV (>5MB, if supported)        | File is processed or error is shown if unsupported   |        |
+| TC073        | Theme Contrast Check   | Verify contrast of text/buttons against background    | All elements have accessible contrast ratios         |        |
+| TC074        | Cancel Button Behavior | Click "cancel" after selecting a file                 | File input clears and no preview/chart is shown      |        |
+| TC075        | Input Validation Bypass| Manually modify file input via dev tools              | App still validates file type and handles properly   |        |
+
+## Visualization integrity
+| Test Case ID |         Feature         |                        Steps to Execute                        |                   Expected Result                    | Status |
+|:------------:|:-----------------------:|:---------------------------------------------------------------:|:----------------------------------------------------:|:------:|
+| TC076        | Column Mismatch         | Upload CSV with uneven number of columns                        | App handles gracefully or displays error            |        |
+| TC077        | Headerless CSV          | Upload a CSV file without headers                               | App infers or shows column names as generic (e.g., A, B, C) |        |
+| TC078        | Special Characters      | Upload a CSV with special characters (ñ, ü, €, 漢字, etc.)       | Table and chart render correctly                    |        |
+| TC079        | HTML Injection Attempt  | Include HTML/JS in a CSV cell                                   | HTML is escaped and not rendered                    |        |
+| TC080        | Duplicate Columns       | Upload CSV with duplicated column names                         | Chart uses correct data, handles duplicates         |        |
+| TC081        | Large Dataset           | Upload CSV with 10,000+ rows                                    | Preview limited, chart remains responsive           |        |
+| TC082        | Missing Data Fields     | Upload CSV with missing values in cells                         | Table shows gaps; chart handles gracefully          |        |
+| TC083        | Whitespace Trimming     | Upload CSV with leading/trailing spaces                         | Spaces are trimmed or shown as-is, consistently     |        |
+| TC084        | Date Column             | Upload CSV with date/time column                                | Dates shown properly in table, not charted          |        |
+| TC085        | Mixed Data Types        | Upload column with both strings and numbers                     | Chart uses only valid numeric rows                  |        |
+| TC086        | Malformed CSV           | Upload file with irregular CSV format                           | App shows error or fallback behavior                |        |
+| TC087        | JSON File Support       | Upload a valid .json file                                       | App parses and displays data                        |        |
+| TC088        | XLSX File Support       | Upload a valid .xlsx file                                       | App parses and displays data                        |        |
+| TC089        | Manual Chart Switch     | After uploading, switch between bar/line/pie charts             | Chart updates correctly                             |        |
+| TC090        | Chart with Same Values  | Upload CSV where all y-values are the same                      | Chart renders with flat bars                        |        |
+| TC091        | Invalid File Extension  | Rename TXT to CSV and upload                                    | App detects invalid format                          |        |
+| TC092        | Accessibility: ARIA     | Check upload area for appropriate ARIA labels                   | ARIA roles are present and accurate                 |        |
+| TC093        | Accessibility: Focus    | Navigate with keyboard and check focus visibility               | All interactive elements highlight on focus         |        |
+| TC094        | Visual Regression       | Reload same file and compare chart/table consistency            | Output matches previous load                        |        |
+| TC095        | Unicode Support         | Upload CSV containing Unicode emoji and symbols                 | Emojis render correctly                             |        |
+| TC096        | Tooltip on Chart        | Hover over a chart bar                                          | Tooltip displays label and value                    |        |
+| TC097        | Chart Axis Scaling      | Upload data with large y-axis variation                        | Y-axis scales dynamically                           |        |
+| TC098        | Drag Event Cancellation | Drag an unsupported file and drop it                            | Drop zone shows error or ignores                    |        |
+| TC099        | Empty Column Handling   | Upload CSV with empty column headers                            | App displays placeholder names or error             |        |
+| TC100        | Multi-chart Layout      | Upload multiple files back-to-back                             | Each chart replaces or adds to layout appropriately |        |
