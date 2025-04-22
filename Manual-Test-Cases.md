@@ -68,3 +68,17 @@
 | TC053        | File Type Labeling     | Upload various supported formats (csv/json/xlsx)       | Correct icon or label is shown (if any)       |        |
 | TC054        | Tooltip on Hover       | Hover over chart bars or buttons                       | Helpful tooltip or alt text is shown          |        |
 | TC055        | File Input Reset Logic | Upload, cancel, and reupload same file                 | Input accepts same file after cancel          |        |
+
+## Chart variety
+| Test Case ID |        Feature         |                    Steps to Execute                    |                Expected Result                | Status |
+|:------------:|:----------------------:|:------------------------------------------------------:|:---------------------------------------------:|:------:|
+| TC056        | Line Chart Support     | Upload CSV with date and numerical values              | Line chart is rendered correctly              |        |
+| TC057        | Pie Chart Option       | Upload CSV with categories and values                  | Pie chart is displayed or available to select |        |
+| TC058        | Scatter Plot Support   | Upload CSV with two continuous numeric variables       | Scatter plot option is enabled                |        |
+| TC059        | Chart Toggle Buttons   | Upload data and try switching chart types              | Chart updates according to selected type      |        |
+| TC060        | Chart with Missing Data| Upload CSV with missing values in some rows            | Chart renders with gaps or handles gracefully |        |
+| TC061        | Chart with Negative Values | Upload CSV with positive and negative numbers     | Chart correctly displays both value ranges    |        |
+| TC062        | High-Density Chart     | Upload CSV with 1000+ points                           | Chart is scrollable, zoomable, or legible     |        |
+| TC063        | Chart Tooltip Accuracy | Hover over chart bars or points                        | Tooltip shows accurate data point info        |        |
+| TC064        | Chart Legend Behavior  | Upload CSV with multiple series (columns)              | Legend appears and can be toggled             |        |
+| TC065        | Chart Axis Labeling    | Upload CSV with long column names                      | Axis labels are truncated or wrapped properly |        |
