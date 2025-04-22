@@ -72,16 +72,16 @@
 ## Chart variety
 | Test Case ID |        Feature         |                    Steps to Execute                    |                Expected Result                | Status |
 |:------------:|:----------------------:|:------------------------------------------------------:|:---------------------------------------------:|:------:|
-| TC056        | Line Chart Support     | Upload CSV with date and numerical values              | Line chart is rendered correctly              |        |
-| TC057        | Pie Chart Option       | Upload CSV with categories and values                  | Pie chart is displayed or available to select |        |
-| TC058        | Scatter Plot Support   | Upload CSV with two continuous numeric variables       | Scatter plot option is enabled                |        |
-| TC059        | Chart Toggle Buttons   | Upload data and try switching chart types              | Chart updates according to selected type      |        |
-| TC060        | Chart with Missing Data| Upload CSV with missing values in some rows            | Chart renders with gaps or handles gracefully |        |
-| TC061        | Chart with Negative Values | Upload CSV with positive and negative numbers     | Chart correctly displays both value ranges    |        |
-| TC062        | High-Density Chart     | Upload CSV with 1000+ points                           | Chart is scrollable, zoomable, or legible     |        |
-| TC063        | Chart Tooltip Accuracy | Hover over chart bars or points                        | Tooltip shows accurate data point info        |        |
-| TC064        | Chart Legend Behavior  | Upload CSV with multiple series (columns)              | Legend appears and can be toggled             |        |
-| TC065        | Chart Axis Labeling    | Upload CSV with long column names                      | Axis labels are truncated or wrapped properly |        |
+| TC056        | Line Chart Support     | Upload CSV with date and numerical values              | Line chart is rendered correctly              |    not implemented    |
+| TC057        | Pie Chart Option       | Upload CSV with categories and values                  | Pie chart is displayed or available to select |  not implemented      |
+| TC058        | Scatter Plot Support   | Upload CSV with two continuous numeric variables       | Scatter plot option is enabled                |     not implemented   |
+| TC059        | Chart Toggle Buttons   | Upload data and try switching chart types              | Chart updates according to selected type      |    not implemented    |
+| TC060        | Chart with Missing Data| Upload CSV with missing values in some rows            | Chart renders with gaps or handles gracefully |  not implemented      |
+| TC061        | Chart with Negative Values | Upload CSV with positive and negative numbers     | Chart correctly displays both value ranges    |  not implemented      |
+| TC062        | High-Density Chart     | Upload CSV with 1000+ points                           | Chart is scrollable, zoomable, or legible     |    not implemented    |
+| TC063        | Chart Tooltip Accuracy | Hover over chart bars or points                        | Tooltip shows accurate data point info        |   not implemented     |
+| TC064        | Chart Legend Behavior  | Upload CSV with multiple series (columns)              | Legend appears and can be toggled             |    not implemented    |
+| TC065        | Chart Axis Labeling    | Upload CSV with long column names                      | Axis labels are truncated or wrapped properly |  not implemented      |
 
 ## User experience
 | Test Case ID |        Feature         |                   Steps to Execute                    |                   Expected Result                   | Status |
@@ -89,13 +89,13 @@
 | TC066        | File Name Display      | Upload a file via browse                              | File name appears next to the "browse" button        |        |
 | TC067        | Drag-and-Drop Upload   | Drag CSV file into drop area                          | File is accepted and preview is shown                |        |
 | TC068        | UI Responsiveness      | Resize browser window to mobile size                  | UI adapts for smaller screens                        |        |
-| TC069        | Keyboard Navigation    | Navigate through inputs and buttons with Tab key      | Focus moves logically and visibly                    |        |
+| TC069        | Keyboard Navigation    | Navigate through inputs and buttons with Tab key      | Focus moves logically and visibly                    |    -    |
 | TC070        | Button Disabled State  | Click "upload" button without selecting a file        | App shows alert or prevents action                   |        |
 | TC071        | Multiple Uploads       | Upload different files one after another              | Chart and table update accordingly                   |        |
 | TC072        | File Size Limit        | Try uploading a large CSV (>5MB, if supported)        | File is processed or error is shown if unsupported   |        |
-| TC073        | Theme Contrast Check   | Verify contrast of text/buttons against background    | All elements have accessible contrast ratios         |        |
+| TC073        | Theme Contrast Check   | Verify contrast of text/buttons against background    | All elements have accessible contrast ratios         |    -    |
 | TC074        | Cancel Button Behavior | Click "cancel" after selecting a file                 | File input clears and no preview/chart is shown      |        |
-| TC075        | Input Validation Bypass| Manually modify file input via dev tools              | App still validates file type and handles properly   |        |
+| TC075        | Input Validation Bypass| Manually modify file input via dev tools              | App still validates file type and handles properly   |    -    |
 
 ## Visualization integrity
 | Test Case ID |         Feature         |                        Steps to Execute                        |                   Expected Result                    | Status |
@@ -111,11 +111,11 @@
 | TC084        | Date Column             | Upload CSV with date/time column                                | Dates shown properly in table, not charted          |        |
 | TC085        | Mixed Data Types        | Upload column with both strings and numbers                     | Chart uses only valid numeric rows                  |        |
 | TC086        | Malformed CSV           | Upload file with irregular CSV format                           | App shows error or fallback behavior                |        |
-| TC087        | JSON File Support       | Upload a valid .json file                                       | App parses and displays data                        |        |
-| TC088        | XLSX File Support       | Upload a valid .xlsx file                                       | App parses and displays data                        |        |
-| TC089        | Manual Chart Switch     | After uploading, switch between bar/line/pie charts             | Chart updates correctly                             |        |
+| TC087        | JSON File Support       | Upload a valid .json file                                       | App parses and displays data                        |   not implemented     |
+| TC088        | XLSX File Support       | Upload a valid .xlsx file                                       | App parses and displays data                        |  not implemented      |
+| TC089        | Manual Chart Switch     | After uploading, switch between bar/line/pie charts             | Chart updates correctly                             |   not implemented     |
 | TC090        | Chart with Same Values  | Upload CSV where all y-values are the same                      | Chart renders with flat bars                        |        |
-| TC091        | Invalid File Extension  | Rename TXT to CSV and upload                                    | App detects invalid format                          |        |
+| TC091        | Invalid File Extension  | Rename TXT to CSV and upload                                    | App detects invalid format                          |    -    |
 | TC092        | Accessibility: ARIA     | Check upload area for appropriate ARIA labels                   | ARIA roles are present and accurate                 |        |
 | TC093        | Accessibility: Focus    | Navigate with keyboard and check focus visibility               | All interactive elements highlight on focus         |        |
 | TC094        | Visual Regression       | Reload same file and compare chart/table consistency            | Output matches previous load                        |        |
